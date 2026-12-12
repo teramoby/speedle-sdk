@@ -10,7 +10,7 @@ Client for the `is-allowed` authorization check of
   source generation. Trimming and AOT compatible.
 - License: UPL-1.0.
 
-This README describes 1.9.0, prepared for release and not yet published.
+This README describes the 1.10.0 SDK for Speedle Engine 1.10.
 The design is in [docs/design.md](../docs/design.md).
 See the [.NET SDK documentation](https://engine.speedle.io/docs/sdks/dotnet/).
 
