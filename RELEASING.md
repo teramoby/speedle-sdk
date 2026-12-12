@@ -19,10 +19,8 @@ all six SDKs release `X.Y.0` together with Engine `X.Y.0`, even without an
 SDK API change. Within an Engine `X.Y` line, each SDK releases its own patch
 versions, for example `node/v1.9.1` and `node/v1.9.2`. A patch number says
 nothing about the Engine patch with the same number: node `1.9.3` and Engine
-`1.9.1` are unrelated, and both belong to the `1.9` line. The next releases
-are `node/v1.9.0`, `python/v1.9.0`, `java/v1.9.0`, `go/v1.9.0`,
-`dotnet/v1.9.0` and `rust/v1.9.0`. This preparation does not publish
-anything; a repository admin starts each release after merge.
+`1.9.1` are unrelated, and both belong to the `1.9` line. A repository admin starts
+each release after the corresponding PR has merged and its CI has passed.
 
 ## What the workflow does
 
