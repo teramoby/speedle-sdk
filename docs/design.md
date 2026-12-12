@@ -1,6 +1,7 @@
 # Speedle SDK design
 
-Status: implemented; stable 1.9.0 releases are being prepared. Originally proposed in
+The SDKs are implemented. See the [published versions](../README.md#packages).
+Originally proposed in
 [teramoby/cloud.speedle.io#212](https://github.com/teramoby/cloud.speedle.io/issues/212).
 The retry, attribute and error contracts below remain binding for 1.x.
 
@@ -1564,17 +1565,16 @@ module path is written into `go.mod` and every import:
   `1.9` line. Breaking API changes require a major version bump, so a
   breaking SDK API change is scheduled with the next Engine major release
   and never shipped inside an `X.Y` line.
-- SDK 1.x supports self-hosted Engine >= 1.6 and Speedle Cloud API v1; SDK
-  1.9.0 keeps that range. Version alignment is not a compatibility claim:
-  Engine v1.9.0 is the installation reference for new deployments, and the
-  recorded real-Engine compatibility runs cover Engine v1.6.0 and v1.8.0.
+- SDK 1.x supports self-hosted Engine >= 1.6 and Speedle Cloud API v1.
+  Engine v1.10.0 is the installation reference for new deployments.
+  The recorded 34-vector runs cover Engine v1.6.0 and v1.8.0.
   The [compatibility evidence](../conformance/README.md#engine-compatibility)
   records how the lower bound is checked. The two backends remain
   self-hosted ADS (no authentication or mutual TLS) and Cloud (an account
   API key as a bearer credential).
 - Releases come only from tags on the default branch, one tag prefix per SDK:
-  `node/v1.9.0`, `python/v1.9.0`, `java/v1.9.0`, `go/v1.9.0`,
-  `dotnet/v1.9.0`, `rust/v1.9.0`. The Go prefix is what Go modules in a
+  `node/v1.10.0`, `python/v1.10.0`, `java/v1.10.0`, `go/v1.10.0`,
+  `dotnet/v1.10.0`, `rust/v1.10.0`. The Go prefix is what Go modules in a
   subdirectory require.
 - The release workflow, `.github/workflows/release.yml`, starts on a tag push
   for Node.js, Python, Java, .NET and Rust. Go starts from a manual dispatch

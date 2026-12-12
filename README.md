@@ -5,10 +5,7 @@ Client libraries for the Speedle authorization decision API,
 "is this subject allowed to perform this action on this resource?" with a few
 lines of code.
 
-**Status:** all six SDKs are implemented, on the Engine 1.9 line; each SDK's
-release PR sets that SDK's version sources, and packages are published by a
-repository admin after merge via the
-[release workflow](RELEASING.md).
+All six SDKs support the Engine 1.10 release line.
 See the [Speedle SDK documentation](https://engine.speedle.io/docs/sdks/).
 
 ## Supported backends
@@ -21,19 +18,18 @@ See the [Speedle SDK documentation](https://engine.speedle.io/docs/sdks/).
 
 ## Packages
 
-All six SDKs are built together, with the same API, retry behaviour and
-conformance suite. The versions below are the next release of each SDK; each
-SDK's release PR sets its version sources, and nothing is released until the
-release workflow runs.
+All six packages share the same API, retry behaviour and conformance suite.
+The [release workflow](RELEASING.md) publishes each package separately.
+Each version links to its registry entry or Go module documentation.
 
-| Language | Package | Next release |
+| Language | Package | Published version |
 | --- | --- | --- |
-| Node.js/TypeScript | [npm `@speedle/sdk`](https://www.npmjs.com/package/@speedle/sdk) | 1.9.0 (unreleased) |
-| Python | [PyPI `speedle`](https://pypi.org/project/speedle/) | 1.9.0 (unreleased) |
-| Java | [Maven Central `io.speedle:speedle-sdk`](https://central.sonatype.com/artifact/io.speedle/speedle-sdk) | 1.9.0 (unreleased) |
-| Go | [`github.com/teramoby/speedle-sdk/go`](https://pkg.go.dev/github.com/teramoby/speedle-sdk/go) | 1.9.1 (unreleased) |
-| C# | [NuGet `Speedle.Sdk`](https://www.nuget.org/packages/Speedle.Sdk) | 1.9.0 (unreleased) |
-| Rust | [crates.io `speedle`](https://crates.io/crates/speedle) | 1.9.0 (unreleased) |
+| Node.js/TypeScript | [npm `@speedle/sdk`](https://www.npmjs.com/package/@speedle/sdk) | [1.10.0](https://www.npmjs.com/package/@speedle/sdk/v/1.10.0) |
+| Python | [PyPI `speedle`](https://pypi.org/project/speedle/) | [1.10.0](https://pypi.org/project/speedle/1.10.0/) |
+| Java | [Maven Central `io.speedle:speedle-sdk`](https://central.sonatype.com/artifact/io.speedle/speedle-sdk) | [1.10.0](https://repo.maven.apache.org/maven2/io/speedle/speedle-sdk/1.10.0/) |
+| Go | [`github.com/teramoby/speedle-sdk/go`](https://pkg.go.dev/github.com/teramoby/speedle-sdk/go) | [1.10.0](https://pkg.go.dev/github.com/teramoby/speedle-sdk/go@v1.10.0) |
+| C# | [NuGet `Speedle.Sdk`](https://www.nuget.org/packages/Speedle.Sdk) | [1.10.0](https://www.nuget.org/packages/Speedle.Sdk/1.10.0) |
+| Rust | [crates.io `speedle`](https://crates.io/crates/speedle) | [1.10.0](https://crates.io/crates/speedle/1.10.0) |
 
 ## Runtime support
 
@@ -72,20 +68,17 @@ and [Rust](https://github.com/rust-lang/rust/blob/master/RELEASES.md).
 SDK major and minor versions are aligned with the Engine; patch numbers are
 independent per package. All six SDKs release `X.Y.0` together with Engine
 `X.Y.0`, even without an SDK API change, and each SDK releases its own patch
-versions within that `X.Y` line. Version alignment is not a compatibility
-claim: SDK 1.9.0 keeps the 1.x support range, self-hosted Engine >= 1.6 and
-Speedle Cloud API v1. The recorded real-Engine compatibility runs cover
-Engine v1.6.0 and v1.8.0; Engine v1.9.0 is the installation reference for new
-deployments. See the
+versions within that `X.Y` line. SDK 1.10.0 keeps the 1.x support range shown above.
+The recorded compatibility runs cover Engine v1.6.0 and v1.8.0. See the
 [compatibility test evidence](conformance/README.md#engine-compatibility)
 for the lower bound and the scope of the tests.
 
 ## Quickstart: self-hosted Speedle (local ADS)
 
-Use [Engine v1.9.0](https://github.com/teramoby/speedle-plus/releases/tag/v1.9.0)
-for a new self-hosted installation. Start with a local ADS; no token is
-needed for an unauthenticated loopback endpoint. Each package README puts
-its self-hosted example first:
+Use [Engine v1.10.0](https://github.com/teramoby/speedle-plus/releases/tag/v1.10.0)
+for a new self-hosted installation. A local ADS with an unauthenticated
+loopback endpoint requires no token. Start with the self-hosted example in
+your SDK’s README.
 
 - [Node.js/TypeScript](node/README.md#quickstart-self-hosted-speedle)
 - [Python](python/README.md#quickstart-self-hosted-speedle-with-asyncio)
