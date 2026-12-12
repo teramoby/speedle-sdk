@@ -9,7 +9,7 @@ Client for the `is-allowed` authorization check of
   transport is `java.net.http.HttpClient`.
 - License: UPL-1.0.
 
-This README describes 1.9.0, prepared for release and not yet published.
+This README describes the 1.10.0 SDK for Speedle Engine 1.10.
 The design is in [docs/design.md](../docs/design.md).
 See the [Java SDK documentation](https://engine.speedle.io/docs/sdks/java/).
 
@@ -25,7 +25,7 @@ for the minimum table and how the minimum and latest releases are tested.
 <dependency>
   <groupId>io.speedle</groupId>
   <artifactId>speedle-sdk</artifactId>
-  <version>1.9.0</version>
+  <version>1.10.0</version>
 </dependency>
 ```
 
