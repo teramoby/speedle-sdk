@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.0 (2026-12-12)
+
+- Align the SDK version with Speedle Engine 1.10.0. The client API and runtime requirements are unchanged.
+
 ## 1.9.0 (2026-11-17)
 
 - Version aligned with Speedle Engine 1.9.0; earlier published releases were
