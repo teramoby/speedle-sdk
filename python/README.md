@@ -8,7 +8,7 @@ runtime dependency is `httpx`.
 The behaviour follows [docs/design.md](../docs/design.md). See the
 [Python SDK documentation](https://engine.speedle.io/docs/sdks/python/).
 
-> This README describes 1.9.0, prepared for release and not yet published.
+> This README describes the 1.10.0 SDK for Speedle Engine 1.10.
 
 See the [compatibility table](https://github.com/teramoby/speedle-sdk#compatibility)
 for supported Engine and Cloud API versions. SDK major and minor versions are
