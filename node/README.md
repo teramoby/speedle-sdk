@@ -8,7 +8,7 @@ tests 22, 24 and 26), ESM and CommonJS, no runtime dependencies. See the
 documentation](https://engine.speedle.io/docs/sdks/node/) and [design
 specification](https://github.com/teramoby/speedle-sdk/blob/main/docs/design.md).
 
-> This README describes 1.9.0, prepared for release and not yet published.
+> This README describes the 1.10.0 SDK for Speedle Engine 1.10.
 
 See the [compatibility table](https://github.com/teramoby/speedle-sdk#compatibility)
 for supported Engine and Cloud API versions. SDK major and minor versions are
