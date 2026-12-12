@@ -199,11 +199,15 @@ SPEEDLE_DIR=/path/to/engine-v1.6.0 e2e/speedle/run-local.sh all
 SPEEDLE_DIR=/path/to/engine-v1.8.0 e2e/speedle/run-local.sh all
 ```
 
-Engine v1.9.0 is the current installation reference. To check it, run the
-same harness with:
+[Engine v1.10.0](https://github.com/teramoby/speedle-plus/releases/tag/v1.10.0)
+is the current installation reference. Each published 1.10.0 SDK passed the
+[installation example](https://github.com/teramoby/speedle-sdk/pull/78)
+against that release. This smoke test checks one allowed GET and one denied
+DELETE. To run the full set of 34 vectors against this release, use the same
+harness.
 
 ```sh
-SPEEDLE_DIR=/path/to/engine-v1.9.0 e2e/speedle/run-local.sh all
+SPEEDLE_DIR=/path/to/engine-v1.10.0 e2e/speedle/run-local.sh all
 ```
 
 These commands load the same policies, check the stored parsed forms and raw
