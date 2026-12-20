@@ -1,5 +1,5 @@
 # The e2e local proof on every change to e2e/ or an SDK: each SDK runner
-# against a self-hosted Speedle REST ADS built from teramoby/speedle-plus at the commit
+# against a self-hosted Speedle REST ADS built from teramoby/speedle-engine at the commit
 # recorded in e2e/vectors.json. No secrets and no network calls to Speedle
 # Cloud; the gamma run is e2e-gamma.yml. See e2e/README.md.
 name: e2e-local
@@ -60,7 +60,7 @@ jobs:
       # on master, so a PR cannot point CI at a commit from a fork.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: teramoby/speedle-plus
+          repository: teramoby/speedle-engine
           ref: master
           fetch-depth: 0
           path: .speedle
@@ -70,7 +70,7 @@ jobs:
           COMMIT: ${{ steps.speedle.outputs.commit }}
         run: |
           if ! git -C .speedle merge-base --is-ancestor "$COMMIT" HEAD 2>/dev/null; then
-            echo "::error::Self-hosted Speedle commit $COMMIT is not on teramoby/speedle-plus master"
+            echo "::error::Self-hosted Speedle commit $COMMIT is not on teramoby/speedle-engine master"
             exit 1
           fi
           git -C .speedle checkout -q --detach "$COMMIT"
